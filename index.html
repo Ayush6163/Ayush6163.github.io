@@ -4,200 +4,83 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ayush Aryan - Computer Science Researcher interested in AI, IoT and Autonomous Systems.">
 <title>Ayush Aryan | Research Portfolio</title>
+<meta name="description" content="Ayush Aryan - Prospective PhD Applicant in Artificial Intelligence and Cyber-Physical Systems.">
 
 <style>
 :root {
-    --bg: #090e18;
-    --panel: #111a2a;
-    --text: #edf2fa;
-    --muted: #a0aec0;
-    --accent: #70b7ff;
-    --border: #26364b;
+  --bg: #0b1020;
+  --card: #131c30;
+  --text: #edf2fa;
+  --muted: #aab6c8;
+  --accent: #76baff;
+  --border: #283750;
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
 body {
-    font-family: Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.75;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  line-height:1.8;
 }
-
-.container {
-    width: 88%;
-    max-width: 1050px;
-    margin: auto;
-}
-
+.container {width:90%;max-width:1050px;margin:auto}
 nav {
-    position: sticky;
-    top: 0;
-    background: rgba(9,14,24,0.95);
-    border-bottom: 1px solid var(--border);
-    z-index: 10;
-    padding: 17px 0;
+  position:sticky;top:0;z-index:10;
+  background:#0b1020;
+  border-bottom:1px solid var(--border);
+  padding:15px 0;
 }
-
-.nav-inner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+.nav {
+  display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:12px;
 }
-
-.logo {
-    font-size: 20px;
-    font-weight: bold;
-    color: white;
-}
-
+.logo {font-size:20px;font-weight:bold}
 nav a {
-    color: var(--muted);
-    text-decoration: none;
-    margin-left: 17px;
-    font-size: 14px;
+  color:var(--muted);text-decoration:none;
+  margin-left:14px;font-size:13px;
 }
-
-nav a:hover { color: var(--accent); }
-
+nav a:hover {color:var(--accent)}
 .hero {
-    padding: 105px 0 85px;
-    border-bottom: 1px solid var(--border);
+  padding:85px 0 65px;
+  border-bottom:1px solid var(--border);
 }
-
-.tag {
-    color: var(--accent);
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+.eyebrow {
+  color:var(--accent);letter-spacing:2px;
+  text-transform:uppercase;font-size:13px;
 }
-
-h1 {
-    font-size: clamp(40px, 8vw, 68px);
-    line-height: 1.15;
-    margin: 18px 0;
-}
-
-.hero h2 {
-    color: var(--accent);
-    font-size: 21px;
-    font-weight: 500;
-    margin-bottom: 20px;
-}
-
-.intro {
-    color: var(--muted);
-    max-width: 750px;
-    font-size: 17px;
-}
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 30px;
-}
-
+h1 {font-size:clamp(38px,7vw,62px);line-height:1.2;margin:15px 0}
+.subtitle {font-size:19px;color:var(--accent);margin-bottom:12px}
+.muted {color:var(--muted)}
+.hero p {max-width:850px;margin-top:12px}
+.buttons {display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
 .btn {
-    display: inline-block;
-    padding: 12px 23px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-weight: bold;
-    border: 1px solid var(--accent);
-    color: var(--accent);
-    transition: 0.2s;
+  display:inline-block;padding:11px 20px;
+  border:1px solid var(--accent);border-radius:7px;
+  color:var(--accent);text-decoration:none;font-weight:bold;
 }
-
-.btn.primary {
-    background: var(--accent);
-    color: #08111f;
-}
-
-.btn:hover {
-    transform: translateY(-3px);
-    opacity: 0.85;
-}
-
-section {
-    padding: 70px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.section-title {
-    font-size: 29px;
-    margin-bottom: 27px;
-}
-
-.section-title span { color: var(--accent); }
-
-.description {
-    color: var(--muted);
-    max-width: 800px;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 18px;
-    margin-top: 25px;
-}
-
+.btn.primary {background:var(--accent);color:#091321}
+.btn:hover {opacity:.8}
+section {padding:60px 0;border-bottom:1px solid var(--border)}
+h2 {font-size:27px;margin-bottom:25px}
+h2 span {color:var(--accent)}
+h3 {font-size:18px;color:var(--accent);margin:17px 0 5px}
 .card {
-    background: var(--panel);
-    padding: 24px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
+  background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:22px;margin:15px 0;
 }
-
-.card h3 {
-    color: var(--accent);
-    margin-bottom: 10px;
-    font-size: 18px;
-}
-
-.card p {
-    color: var(--muted);
-    font-size: 15px;
-}
-
-ul.details {
-    list-style: none;
-    color: var(--muted);
-}
-
-ul.details li {
-    padding: 9px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.contact a {
-    color: var(--accent);
-    text-decoration: none;
-}
-
-footer {
-    padding: 30px 0;
-    text-align: center;
-    color: var(--muted);
-    font-size: 13px;
-}
-
-@media(max-width:650px) {
-    .container { width: 90%; }
-    .nav-inner { align-items: flex-start; flex-direction: column; }
-    nav a { margin: 0 12px 0 0; }
-    .hero { padding: 70px 0; }
-    section { padding: 55px 0; }
+ul {padding-left:22px;color:var(--muted)}
+li {padding:4px 0}
+.publication {margin:18px 0}
+.publication p {color:var(--muted)}
+a {overflow-wrap:anywhere}
+.email {color:var(--accent);text-decoration:none}
+footer {text-align:center;padding:28px;color:var(--muted);font-size:13px}
+@media(max-width:600px) {
+  .nav {align-items:flex-start;flex-direction:column}
+  nav a {margin:0 10px 0 0;display:inline-block}
+  .hero {padding:60px 0}
+  section {padding:45px 0}
 }
 </style>
 </head>
@@ -205,199 +88,208 @@ footer {
 <body>
 
 <nav>
-    <div class="container nav-inner">
-        <div class="logo">Ayush Aryan.</div>
-        <div>
-            <a href="#about">About</a>
-            <a href="#research">Research</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </div>
+<div class="container nav">
+  <div class="logo">Ayush Aryan.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#patents">Patents</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
 </nav>
 
-<header class="hero">
-    <div class="container">
-        <p class="tag">Research Portfolio</p>
+<header class="hero" id="about">
+<div class="container">
+  <div class="eyebrow">Academic & Research Portfolio</div>
+  <h1>Ayush Aryan</h1>
+  <div class="subtitle">
+    Prospective PhD Applicant | Artificial Intelligence &amp; Cyber-Physical Systems
+  </div>
 
-        <h1>Ayush Aryan</h1>
+  <p class="muted">
+    B.E. Computer Science and Engineering, Chandigarh University
+  </p>
 
-        <h2>Artificial Intelligence | IoT | Cyber-Physical Systems</h2>
+  <p>
+    I am a research-oriented Computer Science engineer working on
+    <strong>AI-driven autonomous systems, secure wireless communication,
+    and intelligent IoT infrastructure</strong>. My work focuses on
+    building real-world, deployable systems that combine artificial
+    intelligence with embedded and networked environments.
+  </p>
 
-        <p class="intro">
-            I am a Computer Science and Engineering graduate from
-            Chandigarh University, interested in building intelligent,
-            secure and autonomous technological systems.
+  <p>
+    I am the author of <strong>peer-reviewed IEEE research papers</strong>
+    and the inventor on <strong>multiple patent applications</strong>
+    in the domains of AI-integrated communication systems, autonomous
+    infrastructure, and intelligent control frameworks.
+  </p>
 
-            My research interests include AI-driven autonomous systems,
-            secure wireless communication, intelligent IoT infrastructure,
-            and the integration of artificial intelligence with
-            embedded and networked environments.
-        </p>
+  <div class="buttons">
+    <a class="btn primary"
+       href="./Ayush_One_page_CV%20(1).pdf"
+       target="_blank" rel="noopener">View My CV ↗</a>
 
-        <div class="buttons">
-            <a class="btn primary"
-               href="./Ayush_One_page_CV%20(1).pdf"
-               target="_blank" rel="noopener">
-               View My CV ↗
-            </a>
+    <a class="btn"
+       href="./Ayush_One_page_CV%20(1).pdf"
+       download="Ayush_Aryan_CV.pdf">Download CV ↓</a>
 
-            <a class="btn"
-               href="./Ayush_One_page_CV%20(1).pdf"
-               download="Ayush_Aryan_CV.pdf">
-               Download CV ↓
-            </a>
-
-            <a class="btn" href="#contact">Contact Me</a>
-        </div>
-    </div>
+    <a class="btn" href="#contact">Contact Me</a>
+  </div>
+</div>
 </header>
 
-<main>
-
-<section id="about">
-    <div class="container">
-        <h2 class="section-title">About <span>Me</span></h2>
-
-        <p class="description">
-            My work focuses on exploring practical applications of
-            artificial intelligence, connected systems and intelligent
-            infrastructure. I am particularly interested in research
-            that bridges theoretical computing with real-world
-            implementation.
-
-            I aim to contribute to research-driven environments and
-            collaborate on innovative technological developments.
-        </p>
-    </div>
+<section id="research">
+<div class="container">
+  <h2>Research <span>Interests</span></h2>
+  <div class="card">
+    <ul>
+      <li>Artificial Intelligence &amp; Machine Learning</li>
+      <li>Autonomous and Cyber-Physical Systems</li>
+      <li>Secure Wireless Communication &amp; Signal Intelligence</li>
+      <li>IoT and Embedded Real-Time Systems</li>
+      <li>Edge AI and Intelligent Infrastructure</li>
+    </ul>
+  </div>
+</div>
 </section>
 
-<section id="research">
-    <div class="container">
-        <h2 class="section-title">Research <span>Interests</span></h2>
+<section id="publications">
+<div class="container">
+  <h2><span>Publications</span></h2>
 
-        <div class="grid">
-            <div class="card">
-                <h3>Artificial Intelligence</h3>
-                <p>Machine learning, intelligent agents and AI-driven autonomous systems.</p>
-            </div>
+  <h3>Published</h3>
 
-            <div class="card">
-                <h3>Internet of Things</h3>
-                <p>Smart infrastructure, connected devices and intelligent IoT ecosystems.</p>
-            </div>
+  <div class="card publication">
+    <strong>1. AI-Driven Document Analysis using Streamlit, Faiss, and NVIDIA NeMo</strong>
+    <p>IEEE Xplore, 2024</p>
+  </div>
 
-            <div class="card">
-                <h3>Cyber-Physical Systems</h3>
-                <p>Integration of computation, communication and physical environments.</p>
-            </div>
+  <div class="card publication">
+    <strong>2. AI-Based Mental Health Monitoring with Smartwatch Integration</strong>
+    <p>IEEE Xplore, 2024</p>
+  </div>
 
-            <div class="card">
-                <h3>Wireless Communication</h3>
-                <p>Secure communication architectures and wireless power transfer research.</p>
-            </div>
+  <h3>Under Review / In Preparation</h3>
 
-            <div class="card">
-                <h3>Edge Computing</h3>
-                <p>Distributed intelligence, edge architectures and smart automation.</p>
-            </div>
+  <div class="card publication">
+    <strong>3. From Cloud to Edge: The Evolution of Smart Home Automation through AI and IoT Convergence</strong>
+  </div>
 
-            <div class="card">
-                <h3>Autonomous Systems</h3>
-                <p>Intelligent monitoring, decision-making and autonomous technologies.</p>
-            </div>
-        </div>
-    </div>
+  <div class="card publication">
+    <strong>4. Autonomous Signal Disruption Systems for Secure Wireless Environments</strong>
+  </div>
+</div>
+</section>
+
+<section id="patents">
+<div class="container">
+  <h2>Patents &amp; <span>Inventions</span></h2>
+
+  <div class="card">
+    <strong>Advanced Wireless Power Transfer System (AWPTS)</strong>
+    <p class="muted">Patent Application No. 202411099786 (Filed)</p>
+  </div>
+
+  <div class="card">
+    <strong>IoT-Based Wireless Transportation System (IBWTS)</strong>
+    <p class="muted">Patent Application No. 202511067286 (Filed)</p>
+  </div>
+
+  <div class="card">
+    <strong>De-Sync X – Directed Energy System for Selective Yield of Network Communication</strong>
+    <p class="muted">Patent Application No. 202511065183 (Filed)</p>
+  </div>
+
+  <div class="card">
+    <strong>IGNAR-X – Intelligent Autonomous Reactive Expel System</strong>
+    <p class="muted">Patent documentation in progress</p>
+  </div>
+
+  <div class="card">
+    <strong>ODASH-X – Origami-Deployable Atmospheric Solar Heat Shield</strong>
+    <p class="muted">Patent drafting in progress</p>
+  </div>
+</div>
 </section>
 
 <section id="projects">
-    <div class="container">
-        <h2 class="section-title">Selected <span>Projects</span></h2>
+<div class="container">
+  <h2>Major <span>Projects</span></h2>
 
-        <div class="grid">
-            <div class="card">
-                <h3>FinChat Pro</h3>
-                <p>An AI-powered financial portfolio analysis and conversational assistant.</p>
-            </div>
+  <div class="card">
+    <h3>De-Sync X</h3>
+    <p class="muted">
+      AI-based selective wireless communication disruption system
+      for detecting and neutralizing unauthorized drone and IoT
+      signals. Integrates signal processing, adaptive machine
+      learning detection, and controlled interference mechanisms.
+    </p>
+  </div>
 
-            <div class="card">
-                <h3>TTS OCR Converter</h3>
-                <p>An assistive application combining optical character recognition and text-to-speech.</p>
-            </div>
+  <div class="card">
+    <h3>IGNAR-X</h3>
+    <p class="muted">
+      Autonomous reactive expulsion system using sensor fusion,
+      embedded real-time control, and AI-based decision logic.
+    </p>
+  </div>
 
-            <div class="card">
-                <h3>AIMSOL-X</h3>
-                <p>An intelligent adaptive solar energy optimization research concept.</p>
-            </div>
-
-            <div class="card">
-                <h3>POLAR-X</h3>
-                <p>An intelligent IoT-based autonomous patrol and monitoring system concept.</p>
-            </div>
-
-            <div class="card">
-                <h3>Blockchain Shipment Tracking</h3>
-                <p>A blockchain-based approach to transparent shipment management.</p>
-            </div>
-
-            <div class="card">
-                <h3>Smart Home Automation</h3>
-                <p>Research exploring AI, IoT and the evolution from cloud to edge automation.</p>
-            </div>
-        </div>
-    </div>
+  <div class="card">
+    <h3>ODASH-X</h3>
+    <p class="muted">
+      Conceptualized a space-deployable origami-based solar heat
+      shield controlled using predictive AI stabilization models.
+    </p>
+  </div>
+</div>
 </section>
 
 <section id="education">
-    <div class="container">
-        <h2 class="section-title">Education & <span>Background</span></h2>
-
-        <div class="card">
-            <h3>B.E. / B.Tech in Computer Science and Engineering</h3>
-            <p>Chandigarh University</p>
-            <p>2023 – 2026</p>
-            <p>Academic interests: Artificial Intelligence, IoT,
-               distributed computing and intelligent systems.</p>
-        </div>
-    </div>
+<div class="container">
+  <h2><span>Education</span></h2>
+  <div class="card">
+    <h3>Bachelor of Engineering – Computer Science and Engineering</h3>
+    <p class="muted">Chandigarh University</p>
+    <p>Expected Graduation: August 2026</p>
+  </div>
+</div>
 </section>
 
 <section id="contact">
-    <div class="container contact">
-        <h2 class="section-title">Let's <span>Connect</span></h2>
+<div class="container">
+  <h2>Let's <span>Connect</span></h2>
 
-        <p class="description">
-            I am interested in research collaborations, academic
-            opportunities and discussions around emerging technologies.
-        </p>
+  <p>
+    I am actively seeking <strong>Pre-Doctoral and PhD opportunities
+    (Fall 2027)</strong> in Artificial Intelligence, Cyber-Physical
+    Systems, and Secure Autonomous Infrastructure.
+  </p>
 
-        <div class="buttons">
-            <!-- Replace the email placeholder with your actual email -->
-            <a class="btn primary"
-               href="mailto:ayusharyan.cs@gmail.com">
-               Email Me
-            </a>
+  <div class="card">
+    <p>📧 Email:
+      <a class="email" href="mailto:ayusharyan.cs@gmail.com">
+        ayusharyan.cs@gmail.com
+      </a>
+    </p>
+  </div>
 
-            <a class="btn"
-               href="https://github.com/Ayush6163"
-               target="_blank" rel="noopener">
-               GitHub Profile ↗
-            </a>
-        </div>
-    </div>
+  <div class="buttons">
+    <a class="btn primary" href="mailto:ayusharyan.cs@gmail.com">
+      Email Me
+    </a>
+    <a class="btn" href="https://github.com/Ayush6163"
+       target="_blank" rel="noopener">GitHub Profile ↗</a>
+  </div>
+</div>
 </section>
 
-</main>
-
 <footer>
-    <div class="container">
-        © 2026 Ayush Aryan. All Rights Reserved.
-        <br>
-        Built with curiosity, research and code.
-    </div>
+  © 2026 Ayush Aryan | Academic & Research Portfolio
 </footer>
 
 </body>
 </html>
-
